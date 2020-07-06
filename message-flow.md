@@ -25,6 +25,29 @@ GUI -> Player
 
 `Connect`
 
+
+### join_info
+
+Response to: `player_join`
+
+```
+{
+  method: "join_info",
+  playerid: 3 
+}
+```
+
+### player_join
+
+Player chooses a seat and sends a request to confirm it
+
+```
+{
+  method: "player_join",
+  gui_playerID: 3 
+}
+```
+
 ### walletInfo
 
 Player -> GUI
