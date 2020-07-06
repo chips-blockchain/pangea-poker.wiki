@@ -29,13 +29,16 @@ GUI -> Player
 ### join_info
 
 Response to: `player_join`
+Confirms the user seat or rejects it.
 
 ```
 {
   method: "join_info",
-  playerid: 3 
+  playerid: 3,
+  seat_taken: 0/1
 }
 ```
+
 
 ### player_join
 
@@ -44,7 +47,8 @@ Player chooses a seat and sends a request to confirm it
 ```
 {
   method: "player_join",
-  gui_playerID: 3 
+  gui_playerID: 3,
+  seat_taken: 0
 }
 ```
 
