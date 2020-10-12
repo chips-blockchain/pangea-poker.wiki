@@ -20,8 +20,8 @@ chips-cli sendtoaddress "address" amount ( "comment" "comment_to" subtractfeefro
 Send an amount to a given address.
 
 Arguments:
-1. "address"            (string, required) The bitcoin address to send to.
-2. "amount"             (numeric or string, required) The amount in BTC to send. eg 0.1
+1. "address"            (string, required) The CHIPS address to send to.
+2. "amount"             (numeric or string, required) The amount in CHIPS to send. eg 0.1
 3. "comment"            (string, optional) A comment used to store what the transaction is for.
                              This is not part of the transaction, just kept in your wallet.
 4. "comment_to"         (string, optional) A comment to store the name of the person or organization
