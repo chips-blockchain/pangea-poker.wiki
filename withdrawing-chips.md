@@ -4,6 +4,8 @@
 
 ## Moving CHIPS
 
+A CHIPS wallet can hold any number of addresses.
+
 The user can move his CHIPS using GUI between the addresses of his wallet that runs as a part of his BE node. 
 
 create a new address
