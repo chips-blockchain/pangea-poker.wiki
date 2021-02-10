@@ -26,8 +26,18 @@ WalletInfo is sent in the beginning of the game, when the user joins the table.
 Response
 
 ```
-
+{ 
+      method: "walletInfo", 
+      addr: "bCrYjDLNgY4Vo5roWTsEshLhPd6Rsk8Jg3", 
+      balance: 0.340755, 
+      backend_status: 1 
+}
 ```
+**addr**: CHIPS address
+
+**balance**: current CHIPS balance
+
+**backend_status**: whether the backend is prepared to receive requests
 
 ## Game
 
@@ -39,13 +49,17 @@ Response
 
 ### Player join
 
-The method is sent when the user chooses a seat. GUI_playerID is the seat the user has chosen to seat at. (potentially we could change the naming so it is more consistent).
+The method is sent when the user chooses a seat.
 
 `There is also an inconsistency between Ids on the frontend and on the backend. Ids on the backend start with 0, ids on the frontend start with 1.`
 
 ```
-{ method: "player_join", gui_playerID: id }
+{ 
+      method: "player_join", 
+      gui_playerID: id 
+}
 ```
+**GUI_playerID**: the seat the user has chosen to seat at. (potentially we could change the naming so it is more consistent).
 
 ### Seats
 
@@ -59,8 +73,22 @@ https://github.com/chips-blockchain/bet/blob/master/docs/method_seats.md
 
 ## System messages
 
-{ method: "backend_status" }
 
+### Backend Status
+```
+{ method: "backend_status" }
+```
+
+Response
+
+```
+{ 
+      method: "backend_status", 
+      backend_status: 1 
+} 
+```
+
+Backend sends the response when it is ready (transaction has been mined, cards shuffled, etc) to respond to player_join request.
 
 // Check or fold if time is up
 sendMessage(nextAction, state, dispatch);
