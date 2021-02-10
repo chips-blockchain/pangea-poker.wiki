@@ -1,44 +1,5 @@
 # Messages GUI -> player node
 
-## Wallet
-
-### Withdraw
-
-Used to withdraw CHIPS from the players wallet to an address specified by the player.
-
-```
-{
-      method: "withdraw",
-      addr: string,
-      amount: number
-}
-
-```
-
-### WalletInfo
-
-WalletInfo is sent in the beginning of the game, when the user joins the table. 
-
-```
-{ method: "walletInfo" }
-```
-
-Response
-
-```
-{ 
-      method: "walletInfo", 
-      addr: "bCrYjDLNgY4Vo5roWTsEshLhPd6Rsk8Jg3", 
-      balance: 0.340755, 
-      backend_status: 1 
-}
-```
-**addr**: CHIPS address
-
-**balance**: current CHIPS balance
-
-**backend_status**: whether the backend is prepared to receive requests
-
 ## Game
 
 ### Game
@@ -90,5 +51,41 @@ Response
 
 Backend sends the response when it is ready (transaction has been mined, cards shuffled, etc) to respond to player_join request.
 
-// Check or fold if time is up
-sendMessage(nextAction, state, dispatch);
+## Wallet
+
+### Withdraw
+
+Used to withdraw CHIPS from the players wallet to an address specified by the player.
+
+```
+{
+      method: "withdraw",
+      addr: string,
+      amount: number
+}
+
+```
+
+### WalletInfo
+
+WalletInfo is sent in the beginning of the game, when the user joins the table. 
+
+```
+{ method: "walletInfo" }
+```
+
+Response
+
+```
+{ 
+      method: "walletInfo", 
+      addr: "bCrYjDLNgY4Vo5roWTsEshLhPd6Rsk8Jg3", 
+      balance: 0.340755, 
+      backend_status: 1 
+}
+```
+**addr**: CHIPS address
+
+**balance**: current CHIPS balance
+
+**backend_status**: whether the backend is prepared to receive requests
