@@ -4,6 +4,10 @@
 
 ### Game
 
+Sent by the dealer (through GUI interface) to start the game. 
+
+https://github.com/chips-blockchain/bet/blob/master/docs/method_game.md
+
 ```
 { method: "game" }
 ```
@@ -49,6 +53,7 @@ https://github.com/chips-blockchain/bet/blob/master/docs/method_seats.md
 
 ### Reset 
 
+Sent by the dealer (through GUI interface) to reset the game.
 ```
 { method: "reset" }
 ```
