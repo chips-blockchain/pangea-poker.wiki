@@ -25,6 +25,8 @@ The method is sent when the user chooses a seat.
 }
 ```
 
+**GUI_playerID**: the seat the user has chosen to seat at. (potentially we could change the naming so it is more consistent).
+
 #### Response
 
 When the player clicks SIT_HERE and the backend is ready
@@ -44,8 +46,6 @@ When the player clicks SIT_HERE and the backend is not ready
       backend_status: 0
 }
 ```
-
-**GUI_playerID**: the seat the user has chosen to seat at. (potentially we could change the naming so it is more consistent).
 
 ### Seats
 
