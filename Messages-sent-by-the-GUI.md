@@ -68,7 +68,7 @@ Used to withdraw CHIPS from the players wallet to an address specified by the pl
 
 ### WalletInfo
 
-WalletInfo is sent in the beginning of the game, when the user joins the table. 
+WalletInfo is sent in the beginning of the game, when the user joins the table. This method should be renamed or rearranged since it has information in it which has nothing to do with the wallet, like *table_id* and *max_players*
 
 ```
 { method: "walletInfo" }
@@ -81,7 +81,10 @@ Response
       method: "walletInfo", 
       addr: "bCrYjDLNgY4Vo5roWTsEshLhPd6Rsk8Jg3", 
       balance: 0.340755, 
-      backend_status: 1 
+      backend_status: 1,
+      max_players: 2,
+      table_id: "12313123213",
+      table_stack_in_chips: 10
 }
 ```
 **addr**: CHIPS address
@@ -89,3 +92,9 @@ Response
 **balance**: current CHIPS balance
 
 **backend_status**: whether the backend is prepared to receive requests
+
+**max_players**: maximum number of players at this table, how many seats GUI is supposed to show
+
+**table_id**: current table id
+
+**table_stack_in_chips**: the number of chips that each player should have in order to play the game.
