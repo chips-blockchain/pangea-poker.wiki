@@ -20,6 +20,27 @@ The method is sent when the user chooses a seat.
       gui_playerID: id 
 }
 ```
+
+#### Response
+
+When the player clicks SIT_HERE and the backend is ready
+```
+{
+      method: "info", 
+      playerid: 1, 
+      seat_taken: 0
+}
+```
+
+When the player clicks SIT_HERE and the backend is not ready
+```
+{
+      method: "info", 
+      response_to: "player_join", 
+      backend_status: 0
+}
+```
+
 **GUI_playerID**: the seat the user has chosen to seat at. (potentially we could change the naming so it is more consistent).
 
 ### Seats
@@ -40,7 +61,7 @@ https://github.com/chips-blockchain/bet/blob/master/docs/method_seats.md
 { method: "backend_status" }
 ```
 
-Response
+#### Response
 
 ```
 { 
@@ -74,7 +95,7 @@ WalletInfo is sent in the beginning of the game, when the user joins the table. 
 { method: "walletInfo" }
 ```
 
-Response
+#### Response
 
 ```
 { 
